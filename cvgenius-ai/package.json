@@ -1,0 +1,37 @@
+{
+  "name": "cvgenius-ai",
+  "version": "0.1.0",
+  "description": "AI-powered CV builder SaaS platform",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "admin",
+    "ai-engine"
+  ],
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install && cd ../admin && npm install && cd ../ai-engine && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\" \"cd admin && npm run dev\"",
+    "build": "npm run build -w client && npm run build -w server && npm run build -w admin",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server && npm run test -w client",
+    "lint": "npm run lint -w client && npm run lint -w server && npm run lint -w admin",
+    "db:migrate": "cd database && supabase migration up",
+    "db:seed": "cd database && psql -f seeds/seed_templates.sql"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "cv",
+    "resume",
+    "ai",
+    "saas",
+    "ats",
+    "job-search",
+    "africa"
+  ],
+  "author": "CVGenius AI Team",
+  "license": "MIT"
+}

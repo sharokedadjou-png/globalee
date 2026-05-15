@@ -1,1 +1,8 @@
-{}
+{
+  "pages\\trading-live.js -> ../components/TradingLivePageClient": {
+    "id": "pages\\trading-live.js -> ../components/TradingLivePageClient",
+    "files": [
+      "static/chunks/components_TradingLivePageClient_js.js"
+    ]
+  }
+}

@@ -113,9 +113,9 @@ export default function GlobalInvestissementWebsite() {
           </div>
 
           <div className="mt-12">
-            <a href="https://wa.me/33744296599?text=Bonjour%20Global%20Investissement%2C%20je%20souhaite%20investir" target="_blank" rel="noreferrer">
+            <a href="/login">
               <button className="bg-[#D4A63A] text-[#031B5B] px-8 py-4 rounded-2xl text-lg font-bold hover:scale-105 transition-transform">
-                Découvrir nos investissements
+                Se connecter à la plateforme
               </button>
             </a>
           </div>

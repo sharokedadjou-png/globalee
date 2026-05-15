@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from 'next/link';
 
 export default function Navbar() {
   return (
@@ -27,26 +28,25 @@ export default function Navbar() {
       </div>
 
       {/* Menu */}
-      <nav className="hidden md:flex gap-8 text-lg">
-        <a href="/" className="hover:text-[#D4A63A] transition-colors">
-          Accueil
-        </a>
-
-        <a href="/investissements" className="hover:text-[#D4A63A] transition-colors">
-          Investissements
-        </a>
-
-        <a href="/pricing" className="hover:text-[#D4A63A] transition-colors">
-          Tarifs
-        </a>
-
-        <a href="/success-stories" className="hover:text-[#D4A63A] transition-colors">
-          Succès
-        </a>
-
-        <a href="/faq" className="hover:text-[#D4A63A] transition-colors">
-          Support
-        </a>
+      <nav className="hidden md:flex gap-6 text-lg items-center">
+        <Link href="/dashboard" className="hover:text-[#D4A63A] transition-colors">
+          Dashboard
+        </Link>
+        <Link href="/clients" className="hover:text-[#D4A63A] transition-colors">
+          Clients
+        </Link>
+        <Link href="/trading-live" className="hover:text-[#D4A63A] transition-colors">
+          Trading Live
+        </Link>
+        <Link href="/transactions" className="hover:text-[#D4A63A] transition-colors">
+          Transactions
+        </Link>
+        <Link href="/settings" className="hover:text-[#D4A63A] transition-colors">
+          Paramètres
+        </Link>
+        <Link href="/login" className="rounded-full border border-[#D4A63A] px-5 py-2 text-sm font-semibold hover:bg-[#D4A63A] hover:text-black transition-colors">
+          Connexion
+        </Link>
       </nav>
     </header>
   );

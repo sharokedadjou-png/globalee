@@ -2,5 +2,8 @@
   "/_app": "pages/_app.js",
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
-  "/": "pages/index.js"
+  "/": "pages/index.js",
+  "/trading-live": "pages/trading-live.js",
+  "/login": "pages/login.js",
+  "/pricing": "pages/pricing.js"
 }

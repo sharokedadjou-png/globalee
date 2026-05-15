@@ -1,1 +1,1 @@
-self.__REACT_LOADABLE_MANIFEST="{}"
+self.__REACT_LOADABLE_MANIFEST="{\"pages\\\\trading-live.js -> ../components/TradingLivePageClient\":{\"id\":\"pages\\\\trading-live.js -> ../components/TradingLivePageClient\",\"files\":[\"static/chunks/components_TradingLivePageClient_js.js\"]}}"
